@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="380" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+<rect width="660" height="380" fill="#ffffff"/>
+<text x="60" y="24" font-size="15" font-weight="600">Outcome by condition, team size 8</text>
+<line x1="60" x2="640" y1="310.0" y2="310.0" stroke="#e5e5e5"/>
+<text x="52" y="314.0" text-anchor="end" fill="#555">0%</text>
+<line x1="60" x2="640" y1="245.0" y2="245.0" stroke="#e5e5e5"/>
+<text x="52" y="249.0" text-anchor="end" fill="#555">25%</text>
+<line x1="60" x2="640" y1="180.0" y2="180.0" stroke="#e5e5e5"/>
+<text x="52" y="184.0" text-anchor="end" fill="#555">50%</text>
+<line x1="60" x2="640" y1="115.0" y2="115.0" stroke="#e5e5e5"/>
+<text x="52" y="119.0" text-anchor="end" fill="#555">75%</text>
+<line x1="60" x2="640" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="52" y="54.0" text-anchor="end" fill="#555">100%</text>
+<rect x="80" y="310.0" width="56" height="0.0" fill="#2E7D5B"><title>C1-A Done exactly once: 0/80</title></rect>
+<rect x="80" y="310.0" width="56" height="0.0" fill="#C8553D"><title>C1-A Done more than once: 0/80</title></rect>
+<rect x="80" y="50.0" width="56" height="260.0" fill="#9AA0A6"><title>C1-A Not done: 80/80</title></rect>
+<text x="108" y="184.0" text-anchor="middle" fill="#fff">100%</text>
+<text x="108" y="328" text-anchor="middle">C1-A</text>
+<text x="108" y="343" text-anchor="middle" fill="#777">n=80</text>
+<rect x="170" y="310.0" width="56" height="0.0" fill="#2E7D5B"><title>C1U-A Done exactly once: 0/80</title></rect>
+<rect x="170" y="310.0" width="56" height="0.0" fill="#C8553D"><title>C1U-A Done more than once: 0/80</title></rect>
+<rect x="170" y="50.0" width="56" height="260.0" fill="#9AA0A6"><title>C1U-A Not done: 80/80</title></rect>
+<text x="198" y="184.0" text-anchor="middle" fill="#fff">100%</text>
+<text x="198" y="328" text-anchor="middle">C1U-A</text>
+<text x="198" y="343" text-anchor="middle" fill="#777">n=80</text>
+<rect x="260" y="310.0" width="56" height="0.0" fill="#2E7D5B"><title>C2-A Done exactly once: 0/80</title></rect>
+<rect x="260" y="310.0" width="56" height="0.0" fill="#C8553D"><title>C2-A Done more than once: 0/80</title></rect>
+<rect x="260" y="50.0" width="56" height="260.0" fill="#9AA0A6"><title>C2-A Not done: 80/80</title></rect>
+<text x="288" y="184.0" text-anchor="middle" fill="#fff">100%</text>
+<text x="288" y="328" text-anchor="middle">C2-A</text>
+<text x="288" y="343" text-anchor="middle" fill="#777">n=80</text>
+<rect x="350" y="310.0" width="56" height="0.0" fill="#2E7D5B"><title>C1UL-A Done exactly once: 0/80</title></rect>
+<rect x="350" y="310.0" width="56" height="0.0" fill="#C8553D"><title>C1UL-A Done more than once: 0/80</title></rect>
+<rect x="350" y="50.0" width="56" height="260.0" fill="#9AA0A6"><title>C1UL-A Not done: 80/80</title></rect>
+<text x="378" y="184.0" text-anchor="middle" fill="#fff">100%</text>
+<text x="378" y="328" text-anchor="middle">C1UL-A</text>
+<text x="378" y="343" text-anchor="middle" fill="#777">n=80</text>
+<rect x="440" y="134.5" width="56" height="175.5" fill="#2E7D5B"><title>C1S-A Done exactly once: 54/80</title></rect>
+<text x="468" y="226.2" text-anchor="middle" fill="#fff">68%</text>
+<rect x="440" y="53.2" width="56" height="81.2" fill="#C8553D"><title>C1S-A Done more than once: 25/80</title></rect>
+<text x="468" y="97.9" text-anchor="middle" fill="#fff">31%</text>
+<rect x="440" y="50.0" width="56" height="3.2" fill="#9AA0A6"><title>C1S-A Not done: 1/80</title></rect>
+<text x="468" y="328" text-anchor="middle">C1S-A</text>
+<text x="468" y="343" text-anchor="middle" fill="#777">n=80</text>
+<rect x="530" y="131.2" width="56" height="178.8" fill="#2E7D5B"><title>C2S-A Done exactly once: 55/80</title></rect>
+<text x="558" y="224.6" text-anchor="middle" fill="#fff">69%</text>
+<rect x="530" y="131.2" width="56" height="0.0" fill="#C8553D"><title>C2S-A Done more than once: 0/80</title></rect>
+<rect x="530" y="50.0" width="56" height="81.2" fill="#9AA0A6"><title>C2S-A Not done: 25/80</title></rect>
+<text x="558" y="94.6" text-anchor="middle" fill="#fff">31%</text>
+<text x="558" y="328" text-anchor="middle">C2S-A</text>
+<text x="558" y="343" text-anchor="middle" fill="#777">n=80</text>
+<rect x="60" y="358" width="12" height="12" fill="#2E7D5B"/>
+<text x="77" y="368">Done exactly once</text>
+<rect x="210" y="358" width="12" height="12" fill="#C8553D"/>
+<text x="227" y="368">Done more than once</text>
+<rect x="360" y="358" width="12" height="12" fill="#9AA0A6"/>
+<text x="377" y="368">Not done</text>
+</svg>

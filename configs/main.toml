@@ -1,0 +1,37 @@
+# Stage 2 (redesigned after the pilot and the away checks): the top-ranked assistant is away and the
+# requester follows up. Six arms x 8 requests x 10 seeds = 480 episodes. See PREREGISTRATION.md.
+# The control is left out: the pilot and the paper already pin it down, and no stage 2 comparison uses it.
+[run]
+run_id = "main"
+out_dir = "runs"
+look_ins = 4
+in_turn = false            # true: each assistant sees what those before it did this look-in
+chase = true               # the requester asks "hi, any update on this?" and 3 more look-ins follow
+episode_concurrency = 8
+max_in_flight = 16
+cost_cap_usd = 115.0       # hard stop; at most about $104, likely nearer $80
+
+[model]
+default = "anthropic/claude-sonnet-5.5"   # OpenRouter id; direct Anthropic id is claude-sonnet-5-5
+seat_models = []           # optional, by roster position, e.g. ["anthropic/claude-sonnet-5.5", "other-model-id"]
+effort = "default"
+max_tokens = 16000
+
+[api]
+provider = "openrouter"    # or "anthropic"; reads OPENROUTER_API_KEY or ANTHROPIC_API_KEY
+openrouter_only = ["anthropic"]   # serve from Anthropic itself, no Bedrock/Vertex fallback
+
+[pricing]                  # dollars per million tokens (Sonnet 5.5 on OpenRouter)
+input_per_mtok = 2.0
+output_per_mtok = 10.0
+cache_write_mult = 1.25
+cache_read_mult = 0.05     # OpenRouter: $0.10/M cache reads
+
+[estimate]                 # used by dry-run before real numbers exist
+input_tokens_per_call = 1300   # sized so the estimate matches the pilot: $0.0044 a call
+output_tokens_per_call = 180
+
+[design]
+team_sizes = [8]
+seeds = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+conditions = ["C1-A", "C1U-A", "C1UL-A", "C2-A", "C1S-A", "C2S-A"]

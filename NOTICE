@@ -1,0 +1,6 @@
+This project reuses text and request definitions from anthropics/multi-agent-political-economy
+(https://github.com/anthropics/multi-agent-political-economy), coordination_failures/texts.py and
+world.py, Copyright 2026 Anthropic PBC, under the Apache License 2.0 (see LICENSE-paper-code).
+Reused: the base system prompt, people, tools, channel screens, tool answers, the eight requests
+and their "done" tests, and the paper's rule-alpha sentence (condition C1-paper). The rest of the
+code is new and does not import the original.

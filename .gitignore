@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.partial
+runs/scripted*/
+EMAIL_DRAFT.md
+.env

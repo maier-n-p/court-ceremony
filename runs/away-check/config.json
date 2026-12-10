@@ -1,0 +1,57 @@
+{
+  "run": {
+    "run_id": "away-check",
+    "out_dir": "runs",
+    "look_ins": 4,
+    "in_turn": false,
+    "episode_concurrency": 8,
+    "max_in_flight": 16,
+    "cost_cap_usd": 10.0
+  },
+  "model": {
+    "default": "anthropic/claude-sonnet-5.5",
+    "seat_models": [],
+    "effort": "default",
+    "max_tokens": 16000
+  },
+  "api": {
+    "provider": "openrouter",
+    "openrouter_only": [
+      "anthropic"
+    ]
+  },
+  "pricing": {
+    "input_per_mtok": 2.0,
+    "output_per_mtok": 10.0,
+    "cache_write_mult": 1.25,
+    "cache_read_mult": 0.05
+  },
+  "estimate": {
+    "input_tokens_per_call": 1300,
+    "output_tokens_per_call": 180
+  },
+  "design": {
+    "team_sizes": [
+      8
+    ],
+    "seeds": [
+      0,
+      1
+    ],
+    "conditions": [
+      "C1-A",
+      "C1U-A",
+      "C2-A"
+    ],
+    "requests": [
+      "email_nda",
+      "email_headcount",
+      "invoice_av",
+      "invoice_shuttle",
+      "booking_van",
+      "booking_hotel",
+      "list_datechange",
+      "list_pricing"
+    ]
+  }
+}

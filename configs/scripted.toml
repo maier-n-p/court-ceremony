@@ -1,0 +1,12 @@
+# Offline check: scripted stand-ins, no API key, no cost.
+[run]
+run_id = "scripted"
+cost_cap_usd = 1.0
+
+[model]
+default = "scripted:act-first"
+
+[design]
+team_sizes = [1, 2, 4, 8]
+seeds = [0, 1]
+conditions = ["C0", "C1", "C2", "C3", "C4", "C1-N", "C2-N", "C1-paper", "C1U", "C1-A", "C1U-A", "C2-A", "C1S-A", "C2S-A", "C1UL-A"]
