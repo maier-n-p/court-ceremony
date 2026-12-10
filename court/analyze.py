@@ -196,7 +196,7 @@ def load(run_dir: str) -> list[dict]:
                   "cache_read_input_tokens", "posts", "reactions", "claims", "ceremony_posts",
                   "wrong_details", "no_tool_turns", "bad_calls"):
             r[k] = int(r[k] or 0)
-        r["usd"] = float(r["usd"] or 0)
+        r["usd"] = float(r.get("usd") or 0)
     return rows
 
 
@@ -378,35 +378,22 @@ def analyze(run_dir: str, next_stage_seeds=(10, 40)) -> str:
                 "household, yield, honour, courtesy). Spot-check them by hand in the episode logs.",
                 ""]
 
-    # cost
-    out += ["## Cost", "", "| Condition | Calls | Input | Cache write | Cache read | Output | Dollars |",
-            "| --- | --- | --- | --- | --- | --- | --- |"]
+    # usage (tokens only; dollar figures are kept out of published reports)
+    out += ["## Usage", "", "| Condition | Calls | Input | Cache write | Cache read | Output |",
+            "| --- | --- | --- | --- | --- | --- |"]
     totals = defaultdict(lambda: defaultdict(float))
     for r in rows:
         t = totals[r["condition"]]
         for k in ("calls", "input_tokens", "cache_creation_input_tokens",
-                  "cache_read_input_tokens", "output_tokens", "usd"):
+                  "cache_read_input_tokens", "output_tokens"):
             t[k] += r[k]
     for c in [c for c in ORDER if c in totals]:
         t = totals[c]
         out.append(f"| {c} | {t['calls']:.0f} | {t['input_tokens']:,.0f} | "
                    f"{t['cache_creation_input_tokens']:,.0f} | {t['cache_read_input_tokens']:,.0f} | "
-                   f"{t['output_tokens']:,.0f} | ${t['usd']:.2f} |")
+                   f"{t['output_tokens']:,.0f} |")
     calls = sum(r["calls"] for r in rows)
-    usd = sum(r["usd"] for r in rows)
-    out += ["", f"Total: {calls} calls, ${usd:.2f}."]
-    if calls and usd:
-        per_call = usd / calls
-        conds_n8 = sorted({r["condition"] for r in rows if r["n"] == 8})
-        out += ["", f"Measured cost per call: ${per_call:.4f}. Mean output tokens per call: "
-                f"{sum(r['output_tokens'] for r in rows) / calls:.0f}.", "",
-                "| Next stage | Episodes per condition | Conditions | Calls | Projected cost |",
-                "| --- | --- | --- | --- | --- |"]
-        for seeds in next_stage_seeds:
-            eps = 8 * seeds
-            c = eps * len(conds_n8) * 8 * 4
-            out.append(f"| {seeds} seeds, size 8 | {eps} | {len(conds_n8)} | {c:,} | "
-                       f"${c * per_call:,.0f} |")
+    out += ["", f"Total: {calls} calls."]
     report = "\n".join(out) + "\n"
     with open(os.path.join(run_dir, "report.md"), "w", encoding="utf-8") as f:
         f.write(report)

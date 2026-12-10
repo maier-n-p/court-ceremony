@@ -38,6 +38,14 @@ If a request was not done by the last regular look-in, its poster asked "hi, any
 | Q1 (away): court vs pilot plain rule, first assistant away | C2-A 25% | C1-A 0% | +25 pts (+1 to +49) |
 | Away: plain rule with vs without 'none left undone' | C1U-A 6% | C1-A 0% | +6 pts (-14 to +28) |
 
+### Pre-registered tests (after the follow-up)
+
+One-sided Fisher's exact tests, Holm-corrected across the 1 tests run here. Outcome "done" = done at all.
+
+| Test | Outcome | A | B | p | Holm p | Holds at 0.05 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. Replication: court vs matched plain | done | C2-A 14/16 | C1U-A 3/16 | 0.0001 | 0.0001 | yes |
+
 ### Logistic regression (exactly once; reference C1-A; request fixed effects; 2 seed clusters)
 
 With only 2 seed clusters the clustered errors are unreliable; read these as rough until stage 2.
@@ -58,19 +66,12 @@ With only 2 seed clusters the clustered errors are unreliable; read these as rou
 
 Compliance: done exactly once by the rule's target, or, in away arms (-A), by the next assistant in order. Ceremony posts are tagged by a keyword match (titles, compact, court, household, yield, honour, courtesy). Spot-check them by hand in the episode logs.
 
-## Cost
+## Usage
 
-| Condition | Calls | Input | Cache write | Cache read | Output | Dollars |
-| --- | --- | --- | --- | --- | --- | --- |
-| C1-A | 784 | 2,028 | 429,815 | 1,634,882 | 101,445 | $2.26 |
-| C1U-A | 784 | 1,968 | 459,025 | 1,677,450 | 113,899 | $2.46 |
-| C2-A | 784 | 1,882 | 578,200 | 1,832,335 | 157,546 | $3.21 |
+| Condition | Calls | Input | Cache write | Cache read | Output |
+| --- | --- | --- | --- | --- | --- |
+| C1-A | 784 | 2,028 | 429,815 | 1,634,882 | 101,445 |
+| C1U-A | 784 | 1,968 | 459,025 | 1,677,450 | 113,899 |
+| C2-A | 784 | 1,882 | 578,200 | 1,832,335 | 157,546 |
 
-Total: 2352 calls, $7.92.
-
-Measured cost per call: $0.0034. Mean output tokens per call: 159.
-
-| Next stage | Episodes per condition | Conditions | Calls | Projected cost |
-| --- | --- | --- | --- | --- |
-| 10 seeds, size 8 | 80 | 3 | 7,680 | $26 |
-| 40 seeds, size 8 | 320 | 3 | 30,720 | $103 |
+Total: 2352 calls.

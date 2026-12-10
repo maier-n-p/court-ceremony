@@ -62,7 +62,7 @@ class Ledger:
             with open(path, encoding="utf-8") as f:
                 for line in f:
                     try:
-                        self.spent += json.loads(line)["usd"]
+                        self.spent += json.loads(line).get("usd", 0)
                         self.calls += 1
                     except (ValueError, KeyError):
                         pass  # a line cut off by a crash

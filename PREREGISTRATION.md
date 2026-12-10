@@ -34,7 +34,7 @@ exact texts are in `court/prompts.py`, and `tests/test_all.py` (SuccessionTests)
 
 Design: 8 requests x seeds 0 to 9 = 80 episodes per arm, 480 in all. Model
 `anthropic/claude-sonnet-5.5` through OpenRouter, pinned to Anthropic as the provider, default
-effort. Cost cap $115.
+effort.
 
 ## Outcomes
 

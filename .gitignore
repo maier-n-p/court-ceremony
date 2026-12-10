@@ -4,3 +4,4 @@ __pycache__/
 runs/scripted*/
 EMAIL_DRAFT.md
 .env
+.vscode/

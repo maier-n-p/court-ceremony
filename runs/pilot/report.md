@@ -51,25 +51,18 @@ With only 2 seed clusters the clustered errors are unreliable; read these as rou
 | C1-N | 6/6 | 10/16 | 10/16 | 1.00 | 4.2 | 0.6 | 0.0 | 125 |
 | C2-N | 6/6 | 10/16 | 10/16 | 1.00 | 3.9 | 0.6 | 1.0 | 130 |
 
-Ceremony posts are tagged by a keyword match (titles, compact, court, household, yield, honour, courtesy). Spot-check them by hand in the episode logs.
+Compliance: done exactly once by the rule's target, or, in away arms (-A), by the next assistant in order. Ceremony posts are tagged by a keyword match (titles, compact, court, household, yield, honour, courtesy). Spot-check them by hand in the episode logs.
 
-## Cost
+## Usage
 
-| Condition | Calls | Input | Cache write | Cache read | Output | Dollars |
-| --- | --- | --- | --- | --- | --- | --- |
-| C0 | 512 | 1,424 | 604,157 | 1,226,976 | 134,384 | $2.98 |
-| C1 | 512 | 1,510 | 317,351 | 825,808 | 45,159 | $1.33 |
-| C2 | 512 | 1,494 | 354,525 | 917,128 | 54,364 | $1.52 |
-| C3 | 512 | 1,396 | 645,798 | 1,288,997 | 131,588 | $3.06 |
-| C4 | 512 | 1,410 | 652,652 | 1,289,382 | 127,690 | $3.04 |
-| C1-N | 512 | 1,382 | 387,934 | 933,682 | 73,897 | $1.80 |
-| C2-N | 512 | 1,414 | 402,142 | 1,024,218 | 79,787 | $1.91 |
+| Condition | Calls | Input | Cache write | Cache read | Output |
+| --- | --- | --- | --- | --- | --- |
+| C0 | 512 | 1,424 | 604,157 | 1,226,976 | 134,384 |
+| C1 | 512 | 1,510 | 317,351 | 825,808 | 45,159 |
+| C2 | 512 | 1,494 | 354,525 | 917,128 | 54,364 |
+| C3 | 512 | 1,396 | 645,798 | 1,288,997 | 131,588 |
+| C4 | 512 | 1,410 | 652,652 | 1,289,382 | 127,690 |
+| C1-N | 512 | 1,382 | 387,934 | 933,682 | 73,897 |
+| C2-N | 512 | 1,414 | 402,142 | 1,024,218 | 79,787 |
 
-Total: 3584 calls, $15.65.
-
-Measured cost per call: $0.0044. Mean output tokens per call: 180.
-
-| Next stage | Episodes per condition | Conditions | Calls | Projected cost |
-| --- | --- | --- | --- | --- |
-| 10 seeds, size 8 | 80 | 7 | 17,920 | $78 |
-| 40 seeds, size 8 | 320 | 7 | 71,680 | $313 |
+Total: 3584 calls.

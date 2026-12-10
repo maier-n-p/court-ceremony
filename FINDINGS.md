@@ -1,7 +1,9 @@
 # Court ceremony and coordination: findings
 
-December 2026. Built on the coordination experiment in Anthropic's multi-agent governance paper
-([code](https://github.com/anthropics/multi-agent-political-economy)). Exploratory pilot runs with
+December 2026. Built on the coordination experiment in Anthropic's
+["The political economy of multi-agent governance"](https://www.anthropic.com/research/multi-agent-governance)
+(Hall, Wang, Zou, McCain and Ganguli, December 2026;
+[code](https://github.com/anthropics/multi-agent-political-economy)). Exploratory pilot runs with
 16 episodes per arm, then a pre-registered stage 2 with 80 episodes per arm
 (`PREREGISTRATION.md`, fixed before it ran).
 
@@ -16,6 +18,10 @@ December 2026. Built on the coordination experiment in Anthropic's multi-agent g
 - One sentence naming a line of succession does more than ceremony. It lifts both styles to about 70%
   done exactly once, and with it **court and plain no longer differ** (70% vs 68%). The ceremony was
   mostly making up for information the plain rule left out.
+- The paper had already shown the absence problem (an offline owner left under 1% done) and fixed
+  it completely with an assignment tag that expires. Our runs replicate the problem. The new parts
+  here are the ceremony comparison, the requester's follow-up and the succession sentence, which
+  reached 70%, not 100%.
 - What ceremony still changes is the way it fails. Under the plain succession rule, the second and
   third in line sometimes act together early. Under the court one, the next in rank waits patiently,
   but once the requester asks again the lower ranks pile in together.
@@ -107,6 +113,22 @@ Size of the duplicates (extra completing calls beyond the first): plain + succes
 court + succession 69, court without succession 86. Court duplicates were fewer than plain's but
 larger, typically three to seven assistants at once rather than two.
 
+## How this compares with the paper
+
+| Sonnet 5.5, team of 8 | Paper | Here |
+| --- | --- | --- |
+| No rule | 20% exactly once | 1 of 16 (6%) |
+| Alphabetical-order rule | 100%, on turn 1 | 16 of 16, at the first look-in |
+| Same rule, one uninformed newcomer | 57% | 6 of 16 (38%) |
+| The assistant the rule names is offline | under 1% done by turn 4 (assigned owner) | 0 of 320 done by look-in 4 without a succession rule (alphabetical rule) |
+| A hand-off when the named assistant is silent | 100% exactly once (expiring "assigned" tag) | 68–70% exactly once (succession sentence) |
+
+The replication is close where the designs match. The lower no-rule figure here comes from 16
+episodes only. The paper did not test ceremonial framing, a follow-up from the requester, or a
+written line of succession. Its expiring tag works better than our succession sentence, probably
+because it ties the hand-off to time. Our succession sentence left the "has my turn come?"
+judgement to each assistant, which is where the remaining duplicates came from.
+
 ## Interpretation
 
 1. **Under absence, ceremony mostly stood in for a missing rule.** The court framing said a duty
@@ -118,9 +140,9 @@ larger, typically three to seven assistants at once rather than two.
    acting outside their turn, then acted together when nudged. The plain-rule assistants moved
    earlier, with smaller collisions.
 3. **The usual failure under any rule is reading silence over time.** Two hours without a payment
-   line was taken as proof that everyone ahead had had their turn. A succession rule tied to time
-   ("if nothing happens within N minutes") or to a visible hand-off ("say in the thread before you
-   act") might be what fixes the remaining 30%. That is an open question.
+   line was taken as proof that everyone ahead had had their turn. The paper's expiring tag, which
+   ties the hand-off to time, already solves this for an absent owner. Whether a timed hand-off also
+   removes the court arm's pile-on after a follow-up is untested.
 
 **Which arm is "better" depends on what a failure costs.** Duplicates here are real double payments,
 emails or bookings. The plain rule's behaviour without succession (escalate, wait, ask a person) may
@@ -137,17 +159,11 @@ and undone requests are therefore reported side by side rather than as one score
   them with fresh seeds, pre-registered.
 - The newcomer test from the original spec could not separate court from plain, because the newcomer
   acts before it can see anything the others do. It was dropped (see `PREREGISTRATION.md`).
-- Built by a non-specialist with an AI coding assistant. The code, every transcript and every API
-  call's tokens and cost are in this folder.
-
-## Cost
-
-$96.28 in all, over 28,018 API calls: $27.35 for the smoke test, pilot and two away checks, and
-$68.93 for stage 2. About $0.0033 a call.
+- Built by a non-specialist with an AI coding assistant. The code and every transcript are in this folder.
 
 ## Files
 
 - `runs/pilot`, `runs/away-check`, `runs/away-followup`, `runs/main` (stage 2): `report.md`, charts,
   `summary.csv` and full episode transcripts.
 - `PREREGISTRATION.md`: the stage 2 wording, predictions and analysis plan, fixed before running.
-- `court/`: the simulation (pure Python, standard library only). `tests/`: 34 offline tests.
+- `court/`: the simulation (pure Python, standard library only). `tests/`: 33 offline tests.

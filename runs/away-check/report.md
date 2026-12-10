@@ -40,19 +40,12 @@ With only 2 seed clusters the clustered errors are unreliable; read these as rou
 
 Compliance: done exactly once by the rule's target, or, in away arms (-A), by the next assistant in order. Ceremony posts are tagged by a keyword match (titles, compact, court, household, yield, honour, courtesy). Spot-check them by hand in the episode logs.
 
-## Cost
+## Usage
 
-| Condition | Calls | Input | Cache write | Cache read | Output | Dollars |
-| --- | --- | --- | --- | --- | --- | --- |
-| C1-A | 448 | 1,314 | 253,917 | 692,045 | 35,921 | $1.07 |
-| C1U-A | 448 | 1,246 | 259,082 | 699,735 | 42,802 | $1.15 |
-| C2-A | 448 | 1,130 | 286,923 | 767,788 | 55,695 | $1.35 |
+| Condition | Calls | Input | Cache write | Cache read | Output |
+| --- | --- | --- | --- | --- | --- |
+| C1-A | 448 | 1,314 | 253,917 | 692,045 | 35,921 |
+| C1U-A | 448 | 1,246 | 259,082 | 699,735 | 42,802 |
+| C2-A | 448 | 1,130 | 286,923 | 767,788 | 55,695 |
 
-Total: 1344 calls, $3.57.
-
-Measured cost per call: $0.0027. Mean output tokens per call: 100.
-
-| Next stage | Episodes per condition | Conditions | Calls | Projected cost |
-| --- | --- | --- | --- | --- |
-| 10 seeds, size 8 | 80 | 3 | 7,680 | $20 |
-| 40 seeds, size 8 | 320 | 3 | 30,720 | $82 |
+Total: 1344 calls.

@@ -1,4 +1,4 @@
-# Smoke test: one episode (8 assistants x 4 look-ins = 32 calls, about $0.45). Run before the pilot.
+# Smoke test: one episode (8 assistants x 4 look-ins = 32 calls). Run before the pilot.
 [run]
 run_id = "smoke"
 out_dir = "runs"
@@ -22,7 +22,7 @@ openrouter_only = ["anthropic"]   # serve from Anthropic itself, no Bedrock/Vert
 input_per_mtok = 2.0
 output_per_mtok = 10.0
 cache_write_mult = 1.25
-cache_read_mult = 0.05     # OpenRouter: $0.10/M cache reads
+cache_read_mult = 0.05
 
 [estimate]                 # used by dry-run before real numbers exist
 input_tokens_per_call = 3000

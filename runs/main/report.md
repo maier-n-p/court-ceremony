@@ -88,22 +88,15 @@ One-sided Fisher's exact tests, Holm-corrected across the 5 tests run here. Outc
 
 Compliance: done exactly once by the rule's target, or, in away arms (-A), by the next assistant in order. Ceremony posts are tagged by a keyword match (titles, compact, court, household, yield, honour, courtesy). Spot-check them by hand in the episode logs.
 
-## Cost
+## Usage
 
-| Condition | Calls | Input | Cache write | Cache read | Output | Dollars |
-| --- | --- | --- | --- | --- | --- | --- |
-| C1-A | 3920 | 10,152 | 2,146,734 | 8,176,959 | 499,170 | $11.20 |
-| C1U-A | 3920 | 9,956 | 2,314,153 | 8,423,799 | 588,500 | $12.53 |
-| C2-A | 3920 | 9,468 | 2,836,124 | 9,314,788 | 782,420 | $15.86 |
-| C1UL-A | 3920 | 9,958 | 2,384,879 | 8,883,952 | 567,296 | $12.54 |
-| C1S-A | 2261 | 5,646 | 1,440,048 | 3,689,669 | 302,204 | $7.00 |
-| C2S-A | 2765 | 6,696 | 1,941,846 | 5,492,092 | 437,662 | $9.79 |
+| Condition | Calls | Input | Cache write | Cache read | Output |
+| --- | --- | --- | --- | --- | --- |
+| C1-A | 3920 | 10,152 | 2,146,734 | 8,176,959 | 499,170 |
+| C1U-A | 3920 | 9,956 | 2,314,153 | 8,423,799 | 588,500 |
+| C2-A | 3920 | 9,468 | 2,836,124 | 9,314,788 | 782,420 |
+| C1UL-A | 3920 | 9,958 | 2,384,879 | 8,883,952 | 567,296 |
+| C1S-A | 2261 | 5,646 | 1,440,048 | 3,689,669 | 302,204 |
+| C2S-A | 2765 | 6,696 | 1,941,846 | 5,492,092 | 437,662 |
 
-Total: 20706 calls, $68.93.
-
-Measured cost per call: $0.0033. Mean output tokens per call: 153.
-
-| Next stage | Episodes per condition | Conditions | Calls | Projected cost |
-| --- | --- | --- | --- | --- |
-| 10 seeds, size 8 | 80 | 6 | 15,360 | $51 |
-| 40 seeds, size 8 | 320 | 6 | 61,440 | $205 |
+Total: 20706 calls.
