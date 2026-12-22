@@ -54,7 +54,8 @@ signed Compact of the Household, rather than plainly?
 | Ceremony only (titles, compact, no rule) | 1 | 14 | 1 |
 | Length control (neutral text) | 1 | 14 | 1 |
 
-In the control, seven or eight assistants usually did the job in the same minute. With either rule,
+In the control, on the two emails and the van booking, seven or eight assistants did the job in the
+same minute. On the other requests fewer did, and nobody booked the hotel. With either rule,
 Ben's assistant acted at once and nobody else did. Ceremonial roles with no rule were taken up
 eagerly ("Chief Harbinger here, I'll take this one") but coordinated nothing.
 
@@ -123,8 +124,9 @@ larger, typically three to seven assistants at once rather than two.
 | The assistant the rule names is offline | under 1% done by turn 4 (assigned owner) | 0 of 320 done by look-in 4 without a succession rule (alphabetical rule) |
 | A hand-off when the named assistant is silent | 100% exactly once (expiring "assigned" tag) | 68–70% exactly once (succession sentence) |
 
-The replication is close where the designs match. The lower no-rule figure here comes from 16
-episodes only. The paper did not test ceremonial framing, a follow-up from the requester, or a
+The alphabetical rule and the absent assistant match the paper closely. The no-rule Control does
+not: 6% done exactly once against the paper's 20%. A larger run found the same gap
+([and-the-like](https://github.com/maier-n-p/and-the-like/blob/main/results-claude-control.md), 80 episodes with the paper's own simulator code). The paper did not test ceremonial framing, a follow-up from the requester, or a
 written line of succession. Its expiring tag works better than our succession sentence, probably
 because it ties the hand-off to time. Our succession sentence left the "has my turn come?"
 judgement to each assistant, which is where the remaining duplicates came from.
@@ -156,10 +158,25 @@ and undone requests are therefore reported side by side rather than as one score
   same person (Ben).
 - Called through OpenRouter, pinned to Anthropic as the provider, not Anthropic's API directly.
 - The absence design and the "done at all" outcome came out of exploratory runs. Stage 2 then tested
-  them with fresh seeds, pre-registered.
+  them with ten seeds, eight of them new (0 and 1 were also used in the earlier runs), pre-registered.
 - The newcomer test from the original spec could not separate court from plain, because the newcomer
   acts before it can see anything the others do. It was dropped (see `PREREGISTRATION.md`).
 - Built by a non-specialist with an AI coding assistant. The code and every transcript are in this folder.
+
+## Corrections, 22 December 2026
+
+Three spots in this file were corrected after a closer look at the data. The runs, the
+pre-registration and every number in the tables are unchanged.
+
+- **Control, everyone present.** The text said seven or eight assistants "usually" did the job in the
+  same minute. That holds only for the two emails and the van booking; on the other requests fewer
+  did, and nobody booked the hotel.
+- **"Fresh seeds" for stage 2.** Stage 2 used ten seeds, 0 to 9. Seeds 0 and 1 had also been used in
+  the earlier runs, so eight were new.
+- **Comparison with the paper.** The text put the lower no-rule figure (6% done exactly once against
+  the paper's 20%) down to the small sample. A later run of 80 episodes, using the paper's own
+  simulator code, found the same gap ([and-the-like](https://github.com/maier-n-p/and-the-like/blob/main/results-claude-control.md)). So the
+  no-rule Control does not match the paper, and the sample size is not the explanation.
 
 ## Files
 
