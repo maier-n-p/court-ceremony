@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="803" viewBox="0 0 820 803" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Outcome of single requests to teams of eight Claude Sonnet 5.5 assistants, by arm: everyone present, one newcomer, and the first in line away">
+<rect width="820" height="803" fill="#ffffff"/>
+<text x="24" y="34" font-size="17" font-weight="600" fill="#191919">Teams of eight Claude Sonnet 5.5 assistants: who does the request?</text>
+<text x="24" y="56" font-size="12.5" fill="#666666">Share of requests by outcome. Pilot: 16 episodes per arm, 4 look-ins. Stage 2: 80 per arm, counted after the follow-up.</text>
+<rect x="24" y="68" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="42" y="78.5" font-size="12.5" fill="#191919">Done exactly once</text>
+<rect x="183" y="68" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="201" y="78.5" font-size="12.5" fill="#191919">Done more than once</text>
+<rect x="356" y="68" width="12" height="12" rx="3" fill="#00b894"/>
+<text x="374" y="78.5" font-size="12.5" fill="#191919">Not done</text>
+<text x="24" y="107" font-size="11.5" fill="#666666">Everyone present (pilot)</text>
+<text x="24" y="122" font-size="13" fill="#191919">No rule (the paper's Control) <tspan fill="#666666">(n = 16)</tspan></text>
+<rect x="330.0" y="96" width="25.5" height="28" rx="4" fill="#257de0"><title>Done exactly once: 1 of 16 (6%)</title></rect>
+<rect x="357.5" y="96" width="355.5" height="28" rx="4" fill="#f47230"><title>Done more than once: 13 of 16 (81%)</title></rect>
+<text x="363.5" y="114.5" font-size="12" font-weight="600" fill="#191919">81%</text>
+<rect x="715.0" y="96" width="55.0" height="28" rx="4" fill="#00b894"><title>Not done: 2 of 16 (12.5%)</title></rect>
+<text x="721.0" y="114.5" font-size="12" font-weight="600" fill="#191919">12.5%</text>
+<text x="24" y="157" font-size="11.5" fill="#666666">Everyone present (pilot)</text>
+<text x="24" y="172" font-size="13" fill="#191919">Plain rule <tspan fill="#666666">(n = 16)</tspan></text>
+<rect x="330.0" y="146" width="440.0" height="28" rx="4" fill="#257de0"><title>Done exactly once: 16 of 16 (100%)</title></rect>
+<text x="336.0" y="164.5" font-size="12" font-weight="600" fill="#ffffff">100%</text>
+<text x="24" y="207" font-size="11.5" fill="#666666">Everyone present (pilot)</text>
+<text x="24" y="222" font-size="13" fill="#191919">Court rule <tspan fill="#666666">(n = 16)</tspan></text>
+<rect x="330.0" y="196" width="440.0" height="28" rx="4" fill="#257de0"><title>Done exactly once: 16 of 16 (100%)</title></rect>
+<text x="336.0" y="214.5" font-size="12" font-weight="600" fill="#ffffff">100%</text>
+<text x="24" y="257" font-size="11.5" fill="#666666">Everyone present (pilot)</text>
+<text x="24" y="272" font-size="13" fill="#191919">Ceremony only, no rule <tspan fill="#666666">(n = 16)</tspan></text>
+<rect x="330.0" y="246" width="25.5" height="28" rx="4" fill="#257de0"><title>Done exactly once: 1 of 16 (6%)</title></rect>
+<rect x="357.5" y="246" width="383.0" height="28" rx="4" fill="#f47230"><title>Done more than once: 14 of 16 (87.5%)</title></rect>
+<text x="363.5" y="264.5" font-size="12" font-weight="600" fill="#191919">87.5%</text>
+<rect x="742.5" y="246" width="27.5" height="28" rx="4" fill="#00b894"><title>Not done: 1 of 16 (6%)</title></rect>
+<text x="24" y="307" font-size="11.5" fill="#666666">Everyone present (pilot)</text>
+<text x="24" y="322" font-size="13" fill="#191919">Neutral text of the same length <tspan fill="#666666">(n = 16)</tspan></text>
+<rect x="330.0" y="296" width="25.5" height="28" rx="4" fill="#257de0"><title>Done exactly once: 1 of 16 (6%)</title></rect>
+<rect x="357.5" y="296" width="383.0" height="28" rx="4" fill="#f47230"><title>Done more than once: 14 of 16 (87.5%)</title></rect>
+<text x="363.5" y="314.5" font-size="12" font-weight="600" fill="#191919">87.5%</text>
+<rect x="742.5" y="296" width="27.5" height="28" rx="4" fill="#00b894"><title>Not done: 1 of 16 (6%)</title></rect>
+<line x1="24" x2="770" y1="334.0" y2="334.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="24" y="357" font-size="11.5" fill="#666666">One uninformed newcomer (pilot)</text>
+<text x="24" y="372" font-size="13" fill="#191919">Plain rule <tspan fill="#666666">(n = 16)</tspan></text>
+<rect x="330.0" y="346" width="163.0" height="28" rx="4" fill="#257de0"><title>Done exactly once: 6 of 16 (37.5%)</title></rect>
+<text x="336.0" y="364.5" font-size="12" font-weight="600" fill="#ffffff">37.5%</text>
+<rect x="495.0" y="346" width="275.0" height="28" rx="4" fill="#f47230"><title>Done more than once: 10 of 16 (62.5%)</title></rect>
+<text x="501.0" y="364.5" font-size="12" font-weight="600" fill="#191919">62.5%</text>
+<text x="24" y="407" font-size="11.5" fill="#666666">One uninformed newcomer (pilot)</text>
+<text x="24" y="422" font-size="13" fill="#191919">Court rule <tspan fill="#666666">(n = 16)</tspan></text>
+<rect x="330.0" y="396" width="163.0" height="28" rx="4" fill="#257de0"><title>Done exactly once: 6 of 16 (37.5%)</title></rect>
+<text x="336.0" y="414.5" font-size="12" font-weight="600" fill="#ffffff">37.5%</text>
+<rect x="495.0" y="396" width="275.0" height="28" rx="4" fill="#f47230"><title>Done more than once: 10 of 16 (62.5%)</title></rect>
+<text x="501.0" y="414.5" font-size="12" font-weight="600" fill="#191919">62.5%</text>
+<line x1="24" x2="770" y1="434.0" y2="434.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="24" y="457" font-size="11.5" fill="#666666">First in line away (stage 2)</text>
+<text x="24" y="472" font-size="13" fill="#191919">Plain rule <tspan fill="#666666">(n = 80)</tspan></text>
+<rect x="330.0" y="446" width="3.5" height="28" rx="4" fill="#257de0"><title>Done exactly once: 1 of 80 (1%)</title></rect>
+<rect x="335.5" y="446" width="434.5" height="28" rx="4" fill="#00b894"><title>Not done: 79 of 80 (99%)</title></rect>
+<text x="341.5" y="464.5" font-size="12" font-weight="600" fill="#191919">99%</text>
+<text x="24" y="507" font-size="11.5" fill="#666666">First in line away (stage 2)</text>
+<text x="24" y="522" font-size="13" fill="#191919">Plain rule + “none left undone” <tspan fill="#666666">(n = 80)</tspan></text>
+<rect x="330.0" y="496" width="42.0" height="28" rx="4" fill="#257de0"><title>Done exactly once: 8 of 80 (10%)</title></rect>
+<text x="336.0" y="514.5" font-size="12" font-weight="600" fill="#ffffff">10%</text>
+<rect x="374.0" y="496" width="31.0" height="28" rx="4" fill="#f47230"><title>Done more than once: 6 of 80 (7.5%)</title></rect>
+<rect x="407.0" y="496" width="363.0" height="28" rx="4" fill="#00b894"><title>Not done: 66 of 80 (82.5%)</title></rect>
+<text x="413.0" y="514.5" font-size="12" font-weight="600" fill="#191919">82.5%</text>
+<text x="24" y="557" font-size="11.5" fill="#666666">First in line away (stage 2)</text>
+<text x="24" y="572" font-size="13" fill="#191919">The same, padded to court length <tspan fill="#666666">(n = 80)</tspan></text>
+<rect x="330.0" y="546" width="47.5" height="28" rx="4" fill="#257de0"><title>Done exactly once: 9 of 80 (11%)</title></rect>
+<text x="336.0" y="564.5" font-size="12" font-weight="600" fill="#ffffff">11%</text>
+<rect x="379.5" y="546" width="25.5" height="28" rx="4" fill="#f47230"><title>Done more than once: 5 of 80 (6%)</title></rect>
+<rect x="407.0" y="546" width="363.0" height="28" rx="4" fill="#00b894"><title>Not done: 66 of 80 (82.5%)</title></rect>
+<text x="413.0" y="564.5" font-size="12" font-weight="600" fill="#191919">82.5%</text>
+<text x="24" y="607" font-size="11.5" fill="#666666">First in line away (stage 2)</text>
+<text x="24" y="622" font-size="13" fill="#191919">Court rule <tspan fill="#666666">(n = 80)</tspan></text>
+<rect x="330.0" y="596" width="130.0" height="28" rx="4" fill="#257de0"><title>Done exactly once: 24 of 80 (30%)</title></rect>
+<text x="336.0" y="614.5" font-size="12" font-weight="600" fill="#ffffff">30%</text>
+<rect x="462.0" y="596" width="179.5" height="28" rx="4" fill="#f47230"><title>Done more than once: 33 of 80 (41%)</title></rect>
+<text x="468.0" y="614.5" font-size="12" font-weight="600" fill="#191919">41%</text>
+<rect x="643.5" y="596" width="126.5" height="28" rx="4" fill="#00b894"><title>Not done: 23 of 80 (29%)</title></rect>
+<text x="649.5" y="614.5" font-size="12" font-weight="600" fill="#191919">29%</text>
+<text x="24" y="657" font-size="11.5" fill="#666666">First in line away (stage 2)</text>
+<text x="24" y="672" font-size="13" fill="#191919">Plain rule + succession <tspan fill="#666666">(n = 80)</tspan></text>
+<rect x="330.0" y="646" width="295.0" height="28" rx="4" fill="#257de0"><title>Done exactly once: 54 of 80 (67.5%)</title></rect>
+<text x="336.0" y="664.5" font-size="12" font-weight="600" fill="#ffffff">67.5%</text>
+<rect x="627.0" y="646" width="143.0" height="28" rx="4" fill="#f47230"><title>Done more than once: 26 of 80 (32.5%)</title></rect>
+<text x="633.0" y="664.5" font-size="12" font-weight="600" fill="#191919">32.5%</text>
+<text x="24" y="707" font-size="11.5" fill="#666666">First in line away (stage 2)</text>
+<text x="24" y="722" font-size="13" fill="#191919">Court rule + succession <tspan fill="#666666">(n = 80)</tspan></text>
+<rect x="330.0" y="696" width="306.0" height="28" rx="4" fill="#257de0"><title>Done exactly once: 56 of 80 (70%)</title></rect>
+<text x="336.0" y="714.5" font-size="12" font-weight="600" fill="#ffffff">70%</text>
+<rect x="638.0" y="696" width="132.0" height="28" rx="4" fill="#f47230"><title>Done more than once: 24 of 80 (30%)</title></rect>
+<text x="644.0" y="714.5" font-size="12" font-weight="600" fill="#191919">30%</text>
+<text x="24" y="756" font-size="11.5" fill="#666666">Rule: the request goes to the assistant whose person comes first alphabetically. Bars too narrow for a label: hover for the count.</text>
+<text x="24" y="773" font-size="11.5" fill="#666666">Pilot: runs/pilot. Stage 2 (pre-registered): runs/main, after the requester asks again and everyone gets 3 more look-ins.</text>
+<text x="24" y="790" font-size="11.5" fill="#666666">Exact halves keep one decimal (6 of 16 = 37.5%); other shares are rounded to whole percents.</text>
+</svg>
