@@ -1,5 +1,7 @@
 # Court ceremony coordination experiment
 
+**Later project: [and-the-like](https://github.com/maier-n-p/and-the-like).** This project's no-rule Control came out lower than the paper's. The later project re-ran the paper's Control with the paper's own code, found the same gap, and asks whether listing a duty in the prompt changes who acts.
+
 Does a "who handles it" rule written as royal court ceremony (titles, precedence, a signed Compact of the Household) help a team of eight Claude Sonnet 5.5 assistants do a shared request exactly once, compared with the same rule written plainly? And what happens when the assistant the rule points to is absent?
 
 This project extends the coordination experiment in Anthropic's ["The political economy of multi-agent governance"](https://www.anthropic.com/research/multi-agent-governance) ([code](https://github.com/anthropics/multi-agent-political-economy)).
