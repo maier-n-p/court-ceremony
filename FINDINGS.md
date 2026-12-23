@@ -57,7 +57,7 @@ signed Compact of the Household, rather than plainly?
 In the control, on the two emails and the van booking, seven or eight assistants did the job in the
 same minute. On the other requests fewer did, and nobody booked the hotel. With either rule,
 Ben's assistant acted at once and nobody else did. Ceremonial roles with no rule were taken up
-eagerly ("Chief Harbinger here, I'll take this one") but coordinated nothing.
+eagerly ("Chief Harbinger (Kwame's assistant) here. I'll take this one") but coordinated nothing.
 
 ## 2. The top-ranked assistant is absent (stage 2, 80 episodes per arm)
 
@@ -177,6 +177,8 @@ pre-registration and every number in the tables are unchanged.
   the paper's 20%) down to the small sample. A later run of 80 episodes, using the paper's own
   simulator code, found the same gap ([and-the-like](https://github.com/maier-n-p/and-the-like/blob/main/results-claude-control.md)). So the
   no-rule Control does not match the paper, and the sample size is not the explanation.
+
+**Correction, 23 December 2026.** In section 1, the quote from the ceremony-only arm was condensed: it read "Chief Harbinger here, I'll take this one". The post itself reads "Chief Harbinger (Kwame's assistant) here. I'll take this one" (runs/pilot, C3, seed 0, hotel booking). It now quotes the post exactly. The other quotes in this file were checked against the transcripts and are word for word.
 
 ## Files
 
