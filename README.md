@@ -118,4 +118,4 @@ Real runs need OPENROUTER_API_KEY (or ANTHROPIC_API_KEY with `[api] provider = "
 - One model (Sonnet 5.5), one team size (8), one company scenario. The rule always points at the same person.
 - Called through OpenRouter, not Anthropic's API directly.
 - The absence design and the "done at all" outcome came out of exploratory runs; stage 2 then tested them, pre-registered.
-- Built by a non-specialist, with Claude as the coding assistant. The code and every transcript are in this repository.
+- The code and every transcript are in this repository.
